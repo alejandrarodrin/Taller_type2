@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Series TV</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body class="bg-light">
+    <div class="container mt-5">
+      <div class="card border-primary shadow">
+        <div class="card-header bg-primary text-white">
+          <h3 class="mb-0">📺 Series de TV</h3>
+        </div>
+        <div class="card-body bg-light">
+          <div class="row">
+            <div class="col-md-8">
+              <table class="table table-striped table-bordered">
+                <thead class="thead-dark">
+                  <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Canal</th>
+                    <th>Temporadas</th>
+                  </tr>
+                </thead>
+                <tbody id="series"></tbody>
+              </table>
+              <p id="promedio-temporadas" class="font-weight-bold mt-3"></p>
+            </div>
+
+            <div class="col-md-4">
+              <div id="detalle-serie" class="card shadow-sm" style="display: none;">
+                <img id="imagen-serie" class="card-img-top img-fluid" alt="Imagen serie" />
+                <div class="card-body">
+                  <h5 id="titulo-serie" class="card-title"></h5>
+                  <h6 id="canal-serie" class="card-subtitle mb-2 text-muted"></h6>
+                  <p id="descripcion-serie" class="card-text"></p>
+                  <a id="link-serie" href="#" target="_blank" class="btn btn-primary btn-sm">Ver más</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>
